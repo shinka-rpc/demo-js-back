@@ -31,7 +31,7 @@
     "ws": "^8.21.3"
   },
   "allowScripts": {
-    "bufferutil@4.1.0": true,
-    "esbuild@0.28.2": true
+    "esbuild@0.28.2": true,
+    "bufferutil@4.2.0": true
   }
 }
